@@ -1,0 +1,6 @@
+{
+  "name": "MusicFlow",
+  "description": "Material 3 music streaming and offline playback app with cloud-synced playlists, favorites, equalizer, sleep timer, and modular legal music provider support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
